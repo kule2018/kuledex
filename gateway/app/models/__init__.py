@@ -1,0 +1,37 @@
+"""SQLAlchemy ORM 模型（第 6.1 节核心表 + 本地明细/幂等辅助表）。"""
+
+from app.models.entities import (
+    AlertEvent,
+    AlertRule,
+    AuditLog,
+    Base,
+    CallDetail,
+    CircuitState,
+    Department,
+    ExportTask,
+    ModelConfig,
+    ModelPrice,
+    NotifyChannel,
+    OperationLog,
+    OutboxEvent,
+    Permission,
+    PriceSnapshot,
+    Project,
+    ProjectMember,
+    Provider,
+    QuotaAccount,
+    QuotaLedger,
+    RequestCache,
+    RiskEvent,
+    RiskPolicy,
+    Role,
+    RolePermission,
+    RoutePolicy,
+    RoutePolicyItem,
+    SystemSetting,
+    User,
+    UserRole,
+    VirtualKey,
+)
+
+__all__ = [name for name in globals() if name[0].isupper()]
